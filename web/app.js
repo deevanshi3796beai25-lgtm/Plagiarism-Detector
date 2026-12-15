@@ -146,7 +146,6 @@ async function compare() {
 
 /* ---------- history ---------- */
 function showHistory(h) {
-  $('storage').textContent = `Saved in: ${h.storage}`;
   $('stats').textContent = '';
   const levels = Object.entries(h.levels).map(([k, v]) => `${k} ${v}`).join(', ') || '-';
   for (const [label, value] of [['Comparisons', h.rows.length], ['Average match', `${h.average.toFixed(1)}%`],
