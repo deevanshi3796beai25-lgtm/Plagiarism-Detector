@@ -16,6 +16,7 @@ public class BoundedBuffer<T> {
         this.capacity = capacity;
     }
 
+
     /** Producer side: waits while the buffer is full. */
     public synchronized void put(T item) throws InterruptedException {
         while (items.size() == capacity) {
@@ -35,3 +36,5 @@ public class BoundedBuffer<T> {
         return item;
     }
 }
+/*  this is comment
+int java  */
